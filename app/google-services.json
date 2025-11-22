@@ -1,0 +1,105 @@
+{
+  "project_info": {
+    "project_number": "377549837655",
+    "project_id": "apps-94532",
+    "storage_bucket": "apps-94532.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:377549837655:android:1c3b8576d07d4dc69f1a12",
+        "android_client_info": {
+          "package_name": "com.example.LocationTracker"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "377549837655-ljgmagmh35g17evnh276vqbvrphecnmc.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.LocationTracker",
+            "certificate_hash": "95a2cf08644738cd0a814b8fa4140ba6293743cc"
+          }
+        },
+        {
+          "client_id": "377549837655-skridk4n1ki1jchq4k0cvsh9tds2lmtm.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAmUz3fZdBHvEN2-uRQlVSUuNB-E4D9RT4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "377549837655-skridk4n1ki1jchq4k0cvsh9tds2lmtm.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:377549837655:android:e634c7c8938ee8ba9f1a12",
+        "android_client_info": {
+          "package_name": "com.example.basic"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "377549837655-skridk4n1ki1jchq4k0cvsh9tds2lmtm.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAmUz3fZdBHvEN2-uRQlVSUuNB-E4D9RT4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "377549837655-skridk4n1ki1jchq4k0cvsh9tds2lmtm.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:377549837655:android:f62c92f110d18ba09f1a12",
+        "android_client_info": {
+          "package_name": "com.sky.firebash"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "377549837655-skridk4n1ki1jchq4k0cvsh9tds2lmtm.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAmUz3fZdBHvEN2-uRQlVSUuNB-E4D9RT4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "377549837655-skridk4n1ki1jchq4k0cvsh9tds2lmtm.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
